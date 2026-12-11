@@ -1,6 +1,6 @@
 # Torsion-Space Deep Learning for Tau Filament Classification
 
-A test of whether the abstract structural content of dihedral information contains proprietary predictive ability w.r.t. Tau polymorph classification. 
+A test of whether the abstract structural content of dihedral information contains proprietary predictive ability w.r.t. Tau polymorph classification. The model architecture captures toroidal structure natively by projecting dihedral angles onto hierarchical tori.
 
 ## Workflow
 
