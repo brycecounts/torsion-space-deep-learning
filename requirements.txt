@@ -1,0 +1,13 @@
+numpy
+pandas
+requests
+matplotlib
+torch
+scikit-learn
+tqdm
+biopython
+ripser
+persim
+umap-learn
+py3Dmol
+jupyterlab
