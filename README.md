@@ -1,6 +1,6 @@
 # Torsion-Space Deep Learning for Tau Filament Classification
 
-A computational study of whether hierarchical learning in protein backbone torsion space reveals discriminative structural information beyond marginal angle distributions. Backbone dihedral angles are embedded using periodic sine and cosine mappings. A convolutional encoder extracts local features, with entry-level prediction obtained by aggregating window-level information. A Transformer-based multiple instance learning model is evaluated as an alternative aggregation strategy.
+A test of whether the abstract structural content of dihedral information contains proprietary predictive ability w.r.t. Tau polymorph classification. 
 
 ## Workflow
 
